@@ -1,0 +1,8 @@
+c46ef0a97b3960befdde0cb0e763a6bead202e0690a613ed1a3ddcb274c4edc0  pluginmaster.template.json
+dfcd887af0b9a7b2731007186135f4755dfa9bb3e2acd3f69bd3b5444e7cce7b  README.txt
+bfa80898abf945f734074d7dafcfa6cb6ab7c57bd4fee1f4c31b7297e24a05d2  releases/0.5.79/BUILD-PAIR.json
+9a6433c4a7f5791c2d35077b94ad0b051c62a4380c4a2b36d9736188926eb48b  releases/0.5.79/Donkr-0.5.79.zip
+664e5dfa65fc0bd6f90c7a17054982d16d90d89a1a83fae71feb780fc59a5a94  releases/0.5.79/Donkr-icon.png
+f23bcec357f6b07c4c26e1bcdc53d7214ec94168f1b7acabfb2a0d879f9facb1  releases/0.5.79/Honse-0.9.87.zip
+9892437c277ab2c78efec8bd3f36fd0284209e97d28657990779621bea9c5dcc  releases/0.5.79/Honse-icon.png
+7054ee8444749f094e2957541adbff48ab7cc7cb02019e40414b2e417667c4a7  releases/0.5.79/LICENSE-AGPL-3.0.txt

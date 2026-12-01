@@ -1,0 +1,45 @@
+[
+  {
+    "Author": "Astraea",
+    "Name": "Honse Farm",
+    "InternalName": "HonseFarm.Client",
+    "AssemblyVersion": "0.9.87.0",
+    "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "customization"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Let others see you as you see yourself, reimagined.",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1796071881"
+  },
+  {
+    "Author": "Dorbian",
+    "Name": "Donkr",
+    "InternalName": "HonseFarm.Bridge",
+    "AssemblyVersion": "0.5.79.0",
+    "Description": "Connect your external synchronization accounts to Honse Farm and manage their pairs, permissions and activity in one interface. Install the matching Honse Farm client for integrated synchronization.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "sync",
+      "interop"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Connect Honse to additional synchronization networks.",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1796071882"
+  }
+]

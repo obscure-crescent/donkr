@@ -1,0 +1,9 @@
+{
+  "run": "0.5.79-ad5fdaf04eb44bc1bdfc80af0dac0053",
+  "dllSha256": {
+    "HonseFarm.Bridge": "0581c2654ed06a84746bed7de9118ead5dd428288d41286f602561281bbc8b86",
+    "HonseFarm.Client": "7eb249a6e43b8820afeeef11b8c0f095c888e4f5824afc9e3d2ddb773485e999"
+  },
+  "bridge": "0.5.79",
+  "honse": "0.9.87"
+}
