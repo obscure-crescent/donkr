@@ -18,7 +18,11 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1796071881"
+    "LastUpdate": "1796071881",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-0.9.87.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-0.9.87.zip",
+    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-icon.png",
+    "RepoUrl": "https://github.com/obscure-crescent/donkr"
   },
   {
     "Author": "Dorbian",
@@ -40,6 +44,10 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1796071882"
+    "LastUpdate": "1796071882",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-0.5.79.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-0.5.79.zip",
+    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-icon.png",
+    "RepoUrl": "https://github.com/obscure-crescent/donkr"
   }
 ]
