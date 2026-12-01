@@ -4,11 +4,11 @@
 
 Honse Farm is a place full of beautiful horses, each with its own personality, style and story. Somewhere among the pastures, there might even be a rare unicorn — although nobody seems quite sure where it is hiding.
 
-Now we are opening the gates to welcome some new friends: the donkeys!
+Now we are opening the gates to welcome some new friends: donkeys!
 
-Donkeys are intelligent, curious, dependable and wonderfully individual animals. Popular culture does not always give them the credit they deserve, but here on the farm, they are just as welcome and valued as the horses.
+Donkeys are intelligent, curious, dependable and wonderfully individual animals. Popular culture does not always give them the credit they deserve, but here on the farm, they are just as welcome and valued as horses.
 
-The name **Donkr** is a little affectionate farm-themed humour, not a judgement of other synchronization projects or their communities. Every animal belongs, and every community brings something of its own to the pasture.
+The name **Donkr** is a little affectionate farm-themed humour, not a judgement of other synchronization projects or their communities. Every farm animal belongs, and every community brings something of its own to the pasture.
 
 ## What is Donkr?
 
@@ -31,9 +31,10 @@ Support and feature completeness vary by network and release. Some integrations 
 - Optional texture and resource optimizations designed to preserve appearance quality and improve in-game performance.
 - A smoother experience in everyday gameplay, crowded venues, combat and GPose.
 
-These are development goals, not a guarantee that every feature is already available. Original content and optimized variants must remain distinguishable, and automatic optimization must never modify installed mods.
+These are development goals, not every feature is already available.
+Original content and optimized variants remain distinguishable, and automatic optimization never modifies installed mods.
 
-## Joining the farm
+## Visiting the farm
 
 Donkr and Honse Farm are distributed together through this custom Dalamud plugin repository.
 
