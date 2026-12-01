@@ -1,0 +1,3 @@
+PRIVATE BUILD - NOT APPROVED FOR PUBLICATION.
+Run package-release.ps1 -PreparePublication with exact corresponding source and a successful audit.
+Do not upload this directory or remove the marker to bypass preparation.

@@ -31,8 +31,16 @@ Support and feature completeness vary by network and release. Some integrations 
 - Optional texture and resource optimizations designed to preserve appearance quality and improve in-game performance.
 - A smoother experience in everyday gameplay, crowded venues, combat and GPose.
 
-These are development goals, not every feature is already available.
-Original content and optimized variants remain distinguishable, and automatic optimization never modifies installed mods.
+These are development goals, not every feature is already available. Original content and optimized variants remain distinguishable, and automatic optimization never modifies installed mods.
+
+## What's new around the farm?
+
+The two companions have different jobs, so we've given each its own little corner of the farm to explain what has changed:
+
+- [Honse — improvements to the shared client](HONSE-CHANGES.md): the original client foundations, shared storage, performance work, texture experiments and the experience we're working towards.
+- [Donkr — improvements to the companion](DONKR-CHANGES.md): how the bridge has grown into a more integrated way to manage external networks, with provider-specific safeguards and troubleshooting tools.
+
+Both pages distinguish implemented features, experiments and future ambitions. A feature being present in a tester build is not the same as it being fully tested or approved for release.
 
 ## Visiting the farm
 
@@ -50,11 +58,25 @@ Donkr and Honse Farm are distributed together through this custom Dalamud plugin
 5. Install compatible, matching versions of **Honse Farm** and **Donkr**. Required appearance plugins, such as Penumbra and Glamourer, must be installed separately as appropriate.
 6. Configure only the synchronization networks you wish to use, with your own authorized accounts.
 
+The repository serves the versions that have actually been published. A newer development candidate may still be waiting for testing and approval.
+
+## Finding your way around
+
+Honse is your usual home for pairs, permissions and everyday synchronization. Donkr's `/honsebridge` window offers connection controls and local diagnostics, including texture experiments that can be used without a logged-in character when local storage is ready. Some actions depend on a supported provider, a live game session and the required appearance plugins.
+
+If something doesn't look quite right, include the two plugin versions and a sanitized report from Donkr's local diagnostics. The loopback troubleshooting endpoint, when enabled, is `http://127.0.0.1:17846/diagnostics/v1/all`. Please review reports before sharing them; don't post credentials or private account details.
+
 ## A little patience while the farm grows
 
 This project is under active development. Tester builds may contain bugs, incomplete features or compatibility issues. Please back up your settings, avoid running duplicate versions of the same plugin, and report problems with the relevant plugin versions and sanitized diagnostic information.
 
 Donkr does not merge accounts, override another network's permissions or replace its servers. Each synchronization community retains its own identity, rules and infrastructure. This is an independent integration project; compatibility does not imply official affiliation or endorsement by the other projects.
+
+## A thank-you to the people who planted the first seeds
+
+Donkr is developed by **Dorbian**. Our modified Honse client builds on [Astraea's Honse Farm](https://git.honse.farm/astraea/honse-farm), which in turn builds on Mare Synchronos. We keep the original Honse attribution and existing copyright and license notices. Thank you to the people behind those projects and the appearance plugins that make this possible.
+
+The software is distributed under AGPL-3.0 with the applicable third-party notices. Published builds must provide their corresponding source; private build candidates are not publication approval.
 
 ## One farm, many friends
 

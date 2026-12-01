@@ -3,7 +3,7 @@
     "Author": "Astraea",
     "Name": "Honse Farm",
     "InternalName": "HonseFarm.Client",
-    "AssemblyVersion": "0.9.87.0",
+    "AssemblyVersion": "0.9.106.0",
     "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -16,19 +16,19 @@
     "LoadPriority": 0,
     "Punchline": "Let others see you as you see yourself, reimagined.",
     "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/obscure-crescent/donkr",
+    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Honse-icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1796071881",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-0.9.87.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-0.9.87.zip",
-    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Honse-icon.png",
-    "RepoUrl": "https://github.com/obscure-crescent/donkr"
+    "LastUpdate": "1796127064",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Honse-0.9.106.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Honse-0.9.106.zip"
   },
   {
     "Author": "Dorbian",
     "Name": "Donkr",
     "InternalName": "HonseFarm.Bridge",
-    "AssemblyVersion": "0.5.79.0",
+    "AssemblyVersion": "0.5.98.0",
     "Description": "Connect your external synchronization accounts to Honse Farm and manage their pairs, permissions and activity in one interface. Install the matching Honse Farm client for integrated synchronization.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -42,12 +42,12 @@
     "LoadPriority": 0,
     "Punchline": "Connect Honse to additional synchronization networks.",
     "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/obscure-crescent/donkr",
+    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Donkr-icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1796071882",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-0.5.79.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-0.5.79.zip",
-    "IconUrl": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.79/Donkr-icon.png",
-    "RepoUrl": "https://github.com/obscure-crescent/donkr"
+    "LastUpdate": "1796127065",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Donkr-0.5.98.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/obscure-crescent/donkr/main/releases/0.5.98/Donkr-0.5.98.zip"
   }
 ]
