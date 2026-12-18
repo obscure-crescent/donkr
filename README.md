@@ -1,85 +1,43 @@
-# Donkr — Welcome to the Farm 🫏
+# 🐴 Honse Farm: Full Barn
 
-## Every farm has room for a few more friends
+> **Different herds. Same pasture.**
 
-Honse Farm is a place full of beautiful horses, each with its own personality, style and story. Somewhere among the pastures, there might even be a rare unicorn — although nobody seems quite sure where it is hiding.
+Your friends shouldn't have to switch sync networks just to see your new outfit.
 
-Now we are opening the gates to welcome some new friends: donkeys!
+Full Barn is a character appearance sync plugin for Final Fantasy XIV. It brings your friends, Syncshells, network accounts, shared storage and character tools into one compact in-game interface. Less time managing plugins, more time enjoying Eorzea.
 
-Donkeys are intelligent, curious, dependable and wonderfully individual animals. Popular culture does not always give them the credit they deserve, but here on the farm, they are just as welcome and valued as horses.
+## Welcome to the farm
 
-The name **Donkr** is a little affectionate farm-themed humour, not a judgement of other synchronization projects or their communities. Every farm animal belongs, and every community brings something of its own to the pasture.
+- **People and Communities:** Find your friends, browse joined groups, manage supported permissions and keep local contact details organized.
+- **Pastures**: Connect your supported networks from the same window. Honse and Lightless are the main focus of this early build; other pastures are at different stages of development.
+- **Donkr:** Haul fewer duplicate files, reuse verified resources and explore performance recommendations. Your graphics card deserves a carrot too.
+- **Mool:** A pack mule for your wardrobe. Browse your character library, export your own looks and work with supported character packages.
+- **Gate**: Our gateway to neighboring pastures. Housing discovery is still in private testing.
 
-## What is Donkr?
+The farm is growing. Some network operations and adaptive quality features are still experimental or planned; use the controls available for your connected network. Keep your original mods safe and make sure you're happy with your permissions before syncing.
 
-**Donkr is a companion plugin for Honse Farm, a synchronization client for Final Fantasy XIV.** It is designed to bring multiple appearance synchronization networks together through one application, allowing players to manage their connections without juggling a separate interface for every network.
+## Your first day on the farm
 
-Honse Farm provides the shared synchronization engine, appearance management, local content storage and performance tools. Donkr handles the connections to external synchronization networks, translating their protocols and keeping their individual authentication and permissions separate.
-
-The networks in the project's scope include:
-
-- **Honse** — the farm itself, through the Honse Farm client.
-- **Lightless**, **Snowcloak** and **PlayerSync** — the additional networks Donkr aims to bring into the pasture.
-
-Support and feature completeness vary by network and release. Some integrations are still experimental or under development.
-
-## What are we working towards?
-
-- One familiar interface for managing pairs, permissions and synchronization activity.
-- Shared local content storage, reducing unnecessary duplicate downloads and files.
-- More intelligent transfer scheduling and memory management.
-- Optional texture and resource optimizations designed to preserve appearance quality and improve in-game performance.
-- A smoother experience in everyday gameplay, crowded venues, combat and GPose.
-
-These are development goals, not every feature is already available. Original content and optimized variants remain distinguishable, and automatic optimization never modifies installed mods.
-
-## What's new around the farm?
-
-The two companions have different jobs, so we've given each its own little corner of the farm to explain what has changed:
-
-- [Honse — improvements to the shared client](HONSE-CHANGES.md): the original client foundations, shared storage, performance work, texture experiments and the experience we're working towards.
-- [Donkr — improvements to the companion](DONKR-CHANGES.md): how the bridge has grown into a more integrated way to manage external networks, with provider-specific safeguards and troubleshooting tools.
-
-Both pages distinguish implemented features, experiments and future ambitions. A feature being present in a tester build is not the same as it being fully tested or approved for release.
-
-## Visiting the farm
-
-Donkr and Honse Farm are distributed together through this custom Dalamud plugin repository.
-
-1. Open Dalamud settings with `/xlsettings`.
-2. Go to **Experimental → Custom Plugin Repositories**.
-3. Add the following repository URL:
+1. Open Dalamud settings (`/xlsettings`) and add this custom plugin repository under Experimental:
 
    ```text
    https://raw.githubusercontent.com/obscure-crescent/donkr/main/pluginmaster.json
    ```
 
-4. Save the settings and open the plugin installer with `/xlplugins`.
-5. Install compatible, matching versions of **Honse Farm** and **Donkr**. Required appearance plugins, such as Penumbra and Glamourer, must be installed separately as appropriate.
-6. Configure only the synchronization networks you wish to use, with your own authorized accounts.
+2. In the plugin installer, find **Honse Farm: Full Barn** and install it. Have Penumbra and Glamourer available. Disable any other appearance sync client before enabling Full Barn.
+3. Type `/hf` in game, follow the setup wizard, and connect your account on a supported pasture.
+4. Check your storage and synchronization settings, then say hello to your herd.
 
-The repository serves the versions that have actually been published. A newer development candidate may still be waiting for testing and approval.
+This is an early community build. If something doesn't work, pause syncing and tell us what happened. Please don't include account keys, invitation passwords or other private information in feedback.
 
-## Finding your way around
+## Help us bring the herds together
 
-Honse is your usual home for pairs, permissions and everyday synchronization. Donkr's `/honsebridge` window offers connection controls and local diagnostics, including texture experiments that can be used without a logged-in character when local storage is ready. Some actions depend on a supported provider, a live game session and the required appearance plugins.
+We believe the sync community should be able to enjoy its own networks, friends and communities without needing a separate client for every pasture.
 
-If something doesn't look quite right, include the two plugin versions and a sanitized report from Donkr's local diagnostics. The loopback troubleshooting endpoint, when enabled, is `http://127.0.0.1:17846/diagnostics/v1/all`. Please review reports before sharing them; don't post credentials or private account details.
+We're building Full Barn to make that possible: one client, shared tools and a familiar experience, while respecting the choices and rules of each network. We would love to collaborate with other sync client and server developers, testers, photographers, roleplayers and everyone who simply wants to see their friends looking fabulous.
 
-## A little patience while the farm grows
+Have an idea? Found a bug? Maintain another sync project? We'd love to hear from you. Join the conversation through [GitHub Issues](https://github.com/obscure-crescent/donkr/issues). Let's make the pasture a little bigger, together.
 
-This project is under active development. Tester builds may contain bugs, incomplete features or compatibility issues. Please back up your settings, avoid running duplicate versions of the same plugin, and report problems with the relevant plugin versions and sanitized diagnostic information.
+See [Honse changes](HONSE-CHANGES.md) and [Donkr changes](DONKR-CHANGES.md) for recent player-facing improvements.
 
-Donkr does not merge accounts, override another network's permissions or replace its servers. Each synchronization community retains its own identity, rules and infrastructure. This is an independent integration project; compatibility does not imply official affiliation or endorsement by the other projects.
-
-## A thank-you to the people who planted the first seeds
-
-Donkr is developed by **Dorbian**. Our modified Honse client builds on [Astraea's Honse Farm](https://git.honse.farm/astraea/honse-farm), which in turn builds on Mare Synchronos. We keep the original Honse attribution and existing copyright and license notices. Thank you to the people behind those projects and the appearance plugins that make this possible.
-
-The software is distributed under AGPL-3.0 with the applicable third-party notices. Published builds must provide their corresponding source; private build candidates are not publication approval.
-
-## One farm, many friends
-
-Whether you are a horse, a donkey or that elusive unicorn, there is room for you in the pasture.
-
-Different animals. Different communities. One welcoming farm. 💜
+Made by Astraea & Dorbian, with appreciation for Mare Synchronos and the wider XIV plugin community. AGPL-3.0; corresponding source and licence information accompany each download.

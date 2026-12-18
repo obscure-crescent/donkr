@@ -1,5 +1,5 @@
-Honse Farm and Donkr matched tester distribution.
-PRIVATE DRAFT - technically complete manifest, NOT approved for publication.
-Planned repository URL: https://raw.githubusercontent.com/obscure-crescent/donkr/main/pluginmaster.json
-Install both matched versions. Do not run original or developer duplicates. Install required appearance plugins separately.
-Review third-party dependency and asset license notices and source availability. Explicit operator approval and clean-profile installation tests are required before publication.
+Honse Farm: Full Barn — single-plugin distribution.
+Repository URL: https://raw.githubusercontent.com/obscure-crescent/donkr/main/pluginmaster.json
+Corresponding source: https://github.com/obscure-crescent/donkr/tree/source-0.5.443
+Install only Full Barn; disable old companion and developer copies. Install required appearance plugins separately.
+See README.md for getting started and community feedback. Licence and corresponding source accompany the download.

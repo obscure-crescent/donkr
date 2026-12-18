@@ -1,0 +1,11 @@
+{
+  "gateCredential": "absent",
+  "dllSha256": "bbb697c32afccf742b22c54c7f3baf3c0063e958aa7a4ad3844445a72912ff6a",
+  "run": "0.5.443-8e8c4b2e97844f379ee3f19f54a67e3c",
+  "development": false,
+  "artifact": "0.5.443",
+  "fullBarn": "0.9.450",
+  "declaredInstallCount": 1,
+  "operatorAccepted": false,
+  "entry": "HonseFarm.Client.dll"
+}
